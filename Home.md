@@ -53,3 +53,7 @@ Every class has constructor .IF we do not explicitly write a constructor for a c
  variables are declare with in class , outside any methods with the static keyword .
  A class can have any number of methods.
 hin the method and the variable will be destroyed when the method has completedte member value .
+## what is class ?
+
+              a class is nothing but a blue or a template for creating different objects which define
+    its property and behaviors .java class object exhibit the property and behaviors define by its class.
